@@ -2,20 +2,20 @@
 #### Artificial Intelligence || Software Programming 
 ![Artificial Intelligence || Software Programming ](https://github.com/Abeermorshdy/Abeermorshdy/blob/main/AI.jpeg)
 
-**Salam**, I'm Abeer from Egypt. I'm currently Student at KFS University **Artificial Intelligence** College. I develop my skills in programming with alx-africa **Software Engineer Program**.
+**Salam**, I'm Abeer from Egypt. I'm **Artificial Intelligence Engineer**. I worked as Data analyst at RAYA CX and I'm currently developing my skills in MLOPs and LLMOps.
 ### Skills
-- DSA
-- git 
+- MLOps (Docker, Kurburtness, FastAPI, CI/CD using Github actions, ..)
+- git & GitHub 
 - Shell 
 - MySQL
 - Python 
-- Machine learning 
-- TensorFlow 
-- OpenCV 
+- Machine learning & Deep Learning 
+- Pytorch 
+- LLM
 - Deep Learning 
 
 ### Summary
-- 🌱 I’m currently learning Artificial Intelligence 
+- 🌱 I’m currently Founder of Cody Girl Academy. 
 - 👯 I’m looking to collaborate on Real Projects 
 - 📫 How to reach me: byralmrshdy41@gmail.com 
 
