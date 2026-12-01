@@ -5,18 +5,17 @@
 **Salam**, I'm Abeer from Egypt. I'm **Artificial Intelligence Engineer**. I worked as Data analyst at RAYA CX and I'm currently developing my skills in MLOPs and LLMOps.
 ### Skills
 - MLOps (Docker, Kurburtness, FastAPI, CI/CD using Github actions, ..)
-- git & GitHub 
-- Shell 
-- MySQL
-- Python 
+- git & GitHub
+- Shell scripting
+- Database (MySQL, SQL server, ..)
+- Python prohramming
 - Machine learning & Deep Learning 
 - Pytorch 
-- LLM
-- Deep Learning 
+- LLM & Agents
 
 ### Summary
 - 🌱 I’m currently Founder of Cody Girl Academy. 
-- 👯 I’m looking to collaborate on Real Projects 
+- 👯 I’m looking to collaborate on Real Projects and open to new opportunities.
 - 📫 How to reach me: byralmrshdy41@gmail.com 
 
 
